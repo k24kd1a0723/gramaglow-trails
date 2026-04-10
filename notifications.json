@@ -1,0 +1,20 @@
+[
+  {
+    "id": "note-ecf8a6bb8a45",
+    "title": "Festival alerts enabled",
+    "message": "abc, you will now receive updates for nearby villages and hidden places.",
+    "createdAt": "2026-04-09T15:52:39.569Z"
+  },
+  {
+    "id": "note-1",
+    "title": "Festival season is starting",
+    "message": "Bathukamma celebrations begin on April 12, 2026 in Koyyalagudem.",
+    "createdAt": "2026-04-09T09:00:00.000Z"
+  },
+  {
+    "id": "note-2",
+    "title": "Nearest trail recommendation",
+    "message": "Try Konda Veena Waterfalls if you want a forest waterfall and local guide support.",
+    "createdAt": "2026-04-09T10:00:00.000Z"
+  }
+]

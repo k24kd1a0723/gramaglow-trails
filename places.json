@@ -1,0 +1,66 @@
+[
+  {
+    "id": "falls",
+    "name": "Konda Veena Waterfalls",
+    "village": "Maredumilli",
+    "type": "Waterfall",
+    "distanceText": "14 km from nearest bus stand",
+    "transport": "Shared jeep + 2 km guided trek",
+    "incomeSupport": "Village breakfast stalls, youth guides, bamboo craft sales",
+    "description": "A forest-fringed waterfall route with eco walks, monsoon views, and local breakfast huts managed by village families.",
+    "coordinates": {
+      "lat": 17.6042,
+      "lng": 81.7013
+    },
+    "mapUrl": "https://maps.google.com/?q=Maredumilli+waterfalls",
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "lake",
+    "name": "Thamara Lake View",
+    "village": "Koyyalagudem",
+    "type": "Lake",
+    "distanceText": "8 km from district road",
+    "transport": "Local bus stop + auto rickshaw",
+    "incomeSupport": "Self-help group snacks, handwoven baskets, canoe rides",
+    "description": "A sunrise lake stop with birdwatching, canoe rides, lotus views, and women-led basket stalls.",
+    "coordinates": {
+      "lat": 17.1097,
+      "lng": 81.1641
+    },
+    "mapUrl": "https://maps.google.com/?q=Koyyalagudem+lake",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "craft",
+    "name": "Potters' Courtyard",
+    "village": "Pembarthi",
+    "type": "Craft Village",
+    "distanceText": "5 km from railway halt",
+    "transport": "Rail halt + village shuttle",
+    "incomeSupport": "Pottery workshops, direct craft purchases, homestyle meals",
+    "description": "An artisan lane where visitors can watch shaping, painting, and kiln firing while buying from local makers.",
+    "coordinates": {
+      "lat": 17.9573,
+      "lng": 79.1713
+    },
+    "mapUrl": "https://maps.google.com/?q=Pembarthi+craft+village",
+    "image": "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "fort",
+    "name": "Hill Fort Trail",
+    "village": "Chityal",
+    "type": "Heritage Trail",
+    "distanceText": "11 km from town center",
+    "transport": "Town bus + cycle rental",
+    "incomeSupport": "Storytelling guides, snack vendors, folk performance bookings",
+    "description": "A quiet heritage route with hill views, temple remains, and oral-history walks led by village elders.",
+    "coordinates": {
+      "lat": 17.2321,
+      "lng": 79.3991
+    },
+    "mapUrl": "https://maps.google.com/?q=Hill+fort+trail+Telangana",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80"
+  }
+]

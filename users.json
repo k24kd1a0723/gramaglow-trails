@@ -1,0 +1,34 @@
+[
+  {
+    "id": "user-admin",
+    "name": "Portal Admin",
+    "email": "admin@ruralportal.local",
+    "passwordHash": "e86f78a8a3caf0b60d8e74e5942aa6d86dc150cd3c03338aef25b7d2d7e3acc7",
+    "role": "admin",
+    "createdAt": "2026-04-09T08:00:00.000Z"
+  },
+  {
+    "id": "user-82daf8142e65",
+    "name": "abc",
+    "email": "24kd1a0723@lendi.edu.in",
+    "passwordHash": "e75292f29c9bce8b6a7534b96b8db75e3934a67f9efc17fb32eb68db394c5d5b",
+    "role": "user",
+    "createdAt": "2026-04-09T15:44:08.442Z"
+  },
+  {
+    "id": "user-87febe6238c8",
+    "name": "kkkk",
+    "email": "kkmk@gmail.com",
+    "passwordHash": "92f608bc5cc3080ae2cc03b3841d049e7334bc6222ae6b3fc4abcb9c266f393b",
+    "role": "user",
+    "createdAt": "2026-04-10T14:11:22.107Z"
+  },
+  {
+    "id": "user-2eca9d75c446",
+    "name": "iui",
+    "email": "kkm@gmail.com",
+    "passwordHash": "96efbc43a462ab9d9c6a8173e5b322e17f218b56eb3a05a4bbc53221adebc7b3",
+    "role": "user",
+    "createdAt": "2026-04-10T14:31:11.949Z"
+  }
+]

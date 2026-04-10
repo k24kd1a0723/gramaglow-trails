@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rural Tourism Hidden Gem Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">R</span>
+          <div>
+            <p class="eyebrow" data-i18n="brandTag">Village journeys with purpose</p>
+            <h1 data-i18n="brandTitle">Rural Tourism Hidden Gem Portal</h1>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <label class="language-switcher" for="languageSelect">
+            <span data-i18n="languageLabel">Language</span>
+            <select id="languageSelect" aria-label="Change language">
+              <option value="en">English</option>
+              <option value="te">తెలుగు</option>
+            </select>
+          </label>
+          <a class="action-chip" href="#upload" data-i18n="navContribute">Add Place Photos</a>
+        </div>
+      </nav>
+
+      <section class="hero-grid">
+        <div class="hero-copy">
+          <p class="section-tag" data-i18n="heroTag">Discover. Celebrate. Support.</p>
+          <h2 data-i18n="heroTitle">Bring hidden waterfalls, village festivals, local crafts, and transport details into one welcoming travel portal.</h2>
+          <p class="hero-text" data-i18n="heroText">This portal helps travelers find authentic rural experiences while also increasing income opportunities for village communities through tourism, pottery, weaving, food stalls, folk art, and homestay bookings.</p>
+          <div class="hero-cta-row">
+            <a class="primary-btn" href="#map-section" data-i18n="heroPrimary">Explore Hidden Places</a>
+            <a class="secondary-btn" href="#livelihoods" data-i18n="heroSecondary">Support Local People</a>
+          </div>
+          <div class="hero-stats">
+            <article><strong>24</strong><span data-i18n="statPlaces">Featured hidden places</span></article>
+            <article><strong>08</strong><span data-i18n="statFestivals">Upcoming cultural festivals</span></article>
+            <article><strong>120+</strong><span data-i18n="statMakers">Village artisans & guides</span></article>
+          </div>
+        </div>
+        <aside class="hero-panel">
+          <div class="panel-card warm">
+            <p class="mini-tag" data-i18n="festivalAlertTag">Festival alert</p>
+            <h3 data-i18n="festivalAlertTitle">Bathukamma celebrations begin this weekend in Koyyalagudem.</h3>
+            <p data-i18n="festivalAlertText">Travelers can subscribe to event notifications and receive festival timing, folk dance updates, and transport tips.</p>
+          </div>
+          <div class="panel-card earth">
+            <p class="mini-tag" data-i18n="impactTag">Local impact</p>
+            <h3 data-i18n="impactTitle">Every booking can support potters, bamboo workers, tribal artists, and home cooks.</h3>
+          </div>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="alerts-section">
+        <div class="section-heading">
+          <div>
+            <p class="section-tag" data-i18n="notificationsTag">Live Notifications</p>
+            <h2 data-i18n="notificationsTitle">Cultural festival updates by village and town</h2>
+          </div>
+          <button id="subscribeBtn" class="ghost-btn" type="button" data-i18n="subscribeBtn">Enable Festival Notifications</button>
+        </div>
+        <div id="notificationToast" class="toast" aria-live="polite"></div>
+        <div id="festivalCards" class="festival-grid"></div>
+      </section>
+
+      <section id="map-section" class="map-section">
+        <div class="section-heading">
+          <div>
+            <p class="section-tag" data-i18n="mapTag">Explore Map</p>
+            <h2 data-i18n="mapTitle">Hidden waterfalls, lakes, eco trails, and heritage corners</h2>
+          </div>
+          <p class="section-intro" data-i18n="mapIntro">Tap a location on the illustrated map to view story, timing, transport, and local livelihood links.</p>
+        </div>
+        <div class="map-layout">
+          <div class="map-card">
+            <svg viewBox="0 0 600 420" class="village-map" role="img" aria-label="Illustrated hidden gem map">
+              <defs><linearGradient id="landBlend" x1="0%" x2="100%" y1="0%" y2="100%"><stop offset="0%" stop-color="#d7f0ce"/><stop offset="100%" stop-color="#f7e4bb"/></linearGradient></defs>
+              <path d="M81 89C147 49 252 32 334 57c70 21 143 88 161 165 16 70-11 143-63 182-56 42-137 55-229 35C104 414 39 327 43 239c4-70 5-109 38-150Z" fill="url(#landBlend)"/>
+              <path d="M154 121C201 126 252 110 289 141c34 28 29 76 55 111 22 30 65 45 77 82" fill="none" stroke="#7ea56b" stroke-width="12" stroke-linecap="round"/>
+              <path d="M110 300C188 256 272 256 354 289" fill="none" stroke="#5ba9cb" stroke-width="14" stroke-linecap="round"/>
+              <g class="map-marker is-active" data-place="falls"><circle cx="210" cy="148" r="17"></circle><text x="210" y="154">1</text></g>
+              <g class="map-marker" data-place="lake"><circle cx="352" cy="190" r="17"></circle><text x="352" y="196">2</text></g>
+              <g class="map-marker" data-place="craft"><circle cx="280" cy="304" r="17"></circle><text x="280" y="310">3</text></g>
+              <g class="map-marker" data-place="fort"><circle cx="138" cy="254" r="17"></circle><text x="138" y="260">4</text></g>
+            </svg>
+          </div>
+          <article id="placeDetails" class="place-details"></article>
+        </div>
+      </section>
+
+      <section class="transport-section">
+        <div class="section-heading">
+          <div>
+            <p class="section-tag" data-i18n="transportTag">Travel Smart</p>
+            <h2 data-i18n="transportTitle">Transportation details for every rural destination</h2>
+          </div>
+        </div>
+        <div class="transport-grid">
+          <article class="transport-card"><h3 data-i18n="roadTitle">Road access</h3><p data-i18n="roadText">Find nearest highway junction, village road condition, parking space, and recommended arrival time.</p></article>
+          <article class="transport-card"><h3 data-i18n="busTitle">Bus routes</h3><p data-i18n="busText">Display district bus stand, route number, first and last bus timing, and shared auto availability.</p></article>
+          <article class="transport-card"><h3 data-i18n="railTitle">Rail connections</h3><p data-i18n="railText">Show nearest railway station, station-to-village distance, and taxi fares for visitors.</p></article>
+          <article class="transport-card"><h3 data-i18n="guideTitle">Local guide support</h3><p data-i18n="guideText">Connect travelers with village youth guides for trekking, boating, food trails, and storytelling walks.</p></article>
+        </div>
+      </section>
+
+      <section id="upload" class="upload-section">
+        <div class="section-heading">
+          <div>
+            <p class="section-tag" data-i18n="uploadTag">Community Gallery</p>
+            <h2 data-i18n="uploadTitle">Let users upload photos of hidden places</h2>
+          </div>
+          <p class="section-intro" data-i18n="uploadIntro">Visitors and villagers can add photos to help others see waterfalls, temples, craft streets, and scenic viewpoints before traveling.</p>
+        </div>
+        <div class="upload-layout">
+          <form id="uploadForm" class="upload-form">
+            <label><span data-i18n="placeNameLabel">Place name</span><input id="placeName" type="text" placeholder="Maredumilli Waterfalls"></label>
+            <label><span data-i18n="captionLabel">Caption</span><textarea id="placeCaption" rows="4" placeholder="Tell travelers what makes this hidden place special."></textarea></label>
+            <label><span data-i18n="photoLabel">Add images</span><input id="photoInput" type="file" accept="image/*" multiple></label>
+          </form>
+          <div><div id="gallery" class="gallery-grid"></div></div>
+        </div>
+      </section>
+
+      <section id="livelihoods" class="livelihood-section">
+        <div class="section-heading">
+          <div>
+            <p class="section-tag" data-i18n="livelihoodTag">Village Economy</p>
+            <h2 data-i18n="livelihoodTitle">Tourism that grows income for local families</h2>
+          </div>
+          <p class="section-intro" data-i18n="livelihoodIntro">Beyond sightseeing, the portal helps travelers discover products and experiences made by rural communities.</p>
+        </div>
+        <div class="livelihood-grid" id="livelihoodGrid"></div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "fest-1",
+    "title": "Bathukamma Cultural Nights",
+    "village": "Koyyalagudem",
+    "town": "Eluru Region",
+    "date": "2026-04-12",
+    "description": "Floral celebrations, folk songs, and women-led cultural processions.",
+    "transportNote": "Extra evening buses from the district stand."
+  },
+  {
+    "id": "fest-2",
+    "title": "Tribal Drum and Dance Fair",
+    "village": "Maredumilli",
+    "town": "Alluri Region",
+    "date": "2026-04-18",
+    "description": "Forest dance, bamboo cuisine, and tribal handicraft stalls.",
+    "transportNote": "Shared jeeps arranged from the eco tourism base point."
+  },
+  {
+    "id": "fest-3",
+    "title": "Pottery Street Utsav",
+    "village": "Pembarthi",
+    "town": "Jangaon",
+    "date": "2026-04-26",
+    "description": "Clay workshops, street markets, artisan demos, and family craft sales.",
+    "transportNote": "Village shuttles every 45 minutes from the nearest railway stop."
+  }
+]

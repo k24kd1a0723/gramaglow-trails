@@ -1,0 +1,9 @@
+{
+  "name": "rural-tourism-hidden-gem-portal",
+  "version": "1.0.0",
+  "description": "Full-stack rural tourism portal with auth, notifications, nearest hidden places, and community uploads.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
